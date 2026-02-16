@@ -1,0 +1,124 @@
+body {
+    background-color: #a9a8a8;
+}
+
+.color-container {
+    display: block;
+}
+
+.color-item {
+    display: inline-flex;
+    flex-direction: column;
+    width: 180px;
+    margin-right: 25px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+#color_code1 {
+    background-color: #1e629c;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+#color_code2 {
+    background-color: #226fb1;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+#color_code3 {
+    background-color: #2f89d7;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+#color_code4 {
+    background-color: #4496db;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+#color_code5 {
+    background-color: #00407b;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+#color_code6 {
+    background-color: #ebe8e8;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+#color_code7 {
+    background-color: #ffffff;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+#font-1 {
+    font-family: 'Georgia', serif;
+    font-size: 48px;
+}
+
+#font-2 {
+    font-family: 'Times New Roman', serif;
+    font-size: 48px;
+}
+
+#font-3 {
+    font-family: Times, serif;
+    font-size: 48px;
+}
+
+#font-4 {
+    font-family: Arial, sans-serif;
+    font-size: 48px;
+}
+
+#font-5 {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 48px;
+}
+
+#font-6 {
+    font-family: 'Lucida Sans Unicode', sans-serif;
+    font-size: 48px;
+}
+
+#font-7 {
+    font-family: 'Lucida Grande', sans-serif;
+    font-size: 48px;
+}
+
+#font-8 {
+    font-family: 'Lucida Sans', sans-serif;
+    font-size: 48px;
+}
+
+p {
+    font-family: 'Times New Roman', serif;
+    font-size: 21px;
+}
+
+h1 {
+    font-family: 'Lucida Sans Unicode', sans-serif;
+}
+
+h2 {
+    font-family: 'Lucida Grande', sans-serif;
+    font-size: 30px;
+}
+
+.credits {
+    color:#00407b;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
